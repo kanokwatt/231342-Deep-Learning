@@ -1,0 +1,128 @@
+[
+  {
+    "image_index": 11,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 48,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 0.9987
+  },
+  {
+    "image_index": 50,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 80,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 88,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 160,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 161,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 195,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 359,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 433,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 434,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 1.0
+  },
+  {
+    "image_index": 473,
+    "true_label": "cat",
+    "predicted_label": "dog",
+    "p_dog": 0.9945
+  },
+  {
+    "image_index": 569,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  },
+  {
+    "image_index": 590,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  },
+  {
+    "image_index": 594,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  },
+  {
+    "image_index": 648,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  },
+  {
+    "image_index": 661,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  },
+  {
+    "image_index": 674,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  },
+  {
+    "image_index": 682,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  },
+  {
+    "image_index": 873,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  },
+  {
+    "image_index": 881,
+    "true_label": "dog",
+    "predicted_label": "cat",
+    "p_dog": 0.0
+  }
+]

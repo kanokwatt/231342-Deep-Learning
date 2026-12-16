@@ -1,0 +1,33 @@
+{
+  "param_check": {
+    "conv2d": 73728,
+    "separable": 8768
+  },
+  "mini_xception": {
+    "params": 721857,
+    "epochs": 60,
+    "per_seed": [
+      {
+        "seed": 0,
+        "test_acc": 0.7609999775886536,
+        "minutes": 7.5,
+        "best_epoch": 38
+      },
+      {
+        "seed": 1,
+        "test_acc": 0.7900000214576721,
+        "minutes": 7.3,
+        "best_epoch": 38
+      },
+      {
+        "seed": 2,
+        "test_acc": 0.7419999837875366,
+        "minutes": 7.4,
+        "best_epoch": 35
+      }
+    ],
+    "mean_acc": 76.4,
+    "sd_acc": 2.4
+  },
+  "fine_tuning_wrong": 21
+}

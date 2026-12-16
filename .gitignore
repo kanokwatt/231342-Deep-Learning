@@ -1,0 +1,17 @@
+# API token ส่วนตัว ห้าม commit
+kaggle.json
+
+# โมเดลและ checkpoint ขนาดใหญ่ (แนบใน GitHub Releases แทน)
+*.keras
+*_ckpt.zip
+
+# ไฟล์ชั่วคราว
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# ไฟล์ PowerPoint ไม่อนุญาตให้ upload (ใช้ PDF แทน)
+Slide/ppt/
+*.pptx
+*.ppt
+*.potx
