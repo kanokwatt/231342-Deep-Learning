@@ -7,23 +7,206 @@
 
 ## สรุปเนื้อหาแต่ละบท
 
-| บท | หัวข้อ | เนื้อหาหลัก | ชุดข้อมูล | Lecture | Lab |
-|:--|:--|:--|:--|:--|:--|
-| 1 | Deep Learning: พื้นฐานโครงข่ายประสาทเทียม | Linear Regression และ MSE · ผลของ outlier · Multiple Linear Regression (MLR) · การปรับสเกล (Z-score) กับ Gradient Descent · นิวรอน ชั้นซ่อน และ ReLU · learning rate, batch, optimizer · แบ่ง Train / Val / Test · Regularization (L1/L2, dropout, early stopping) | บ้าน 12 หลัง, บ้าน 600 หลัง (ข้อมูลสมมติ) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%201%20Deep%20Learning%20%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%20v5.pdf) | `chapter1_house_outlier.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house_outlier.ipynb) <br>`chapter1_house600_forecast.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house600_forecast.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** [`house12.csv`](code/ch01/house12.csv) · [`house600.csv`](code/ch01/house600.csv) |
-| 2 | Image Classification: ConvNet | Convolution, padding, stride, pooling · ConvNet เทียบ Dense · data augmentation, dropout · feature extraction และ fine-tuning ด้วย VGG16 | MNIST, Dogs vs Cats (1,000 / 500 / 1,000 ภาพ) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%202%20Image%20Classification%20with%20ConvNet.pdf) | `chapter2_part1_mnist_convnet.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch02/chapter2_part1_mnist_convnet.ipynb) <br>`chapter2_part2_dogs_vs_cats.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch02/chapter2_part2_dogs_vs_cats.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** `kaggle.json` (API token สำหรับดาวน์โหลด Dogs vs Cats) · `fine_tuning.keras` (ใช้ต่อในบทที่ 3A) |
-| 3A | ConvNet ขั้นสูง: สถาปัตยกรรมสมัยใหม่และการอ่านใจโมเดล | Residual connection, BatchNormalization, SeparableConv2D · mini-Xception · activation ชั้นกลาง, filter visualization · Grad-CAM · รายงานผล 3 Seed (ค่าเฉลี่ย ± SD) | Dogs vs Cats | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%203A%20ConvNet%20%E0%B8%82%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%AA%E0%B8%B9%E0%B8%87.pdf) | `chapter3A_modern_convnets_v2.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch03/chapter3A_modern_convnets_v2.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** [`results_ch3a.json`](code/ch03/results_ch3a.json) · [`wrong_predictions.json`](code/ch03/wrong_predictions.json) · [`ch3a_outputs.zip`](code/ch03/ch3a_outputs.zip) · ต้องใช้ `fine_tuning.keras` จากบทที่ 2 |
-| 3B | ไปไกลกว่าการจำแนก: Detection และ Segmentation | Classification / Detection / Segmentation · IoU ของกล่อง, anchor, NMS, แนวคิด YOLO · U-Net แบบย่อ และผลของ skip connection · mean IoU และกับดักของ pixel accuracy | Oxford-IIIT Pet | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%203B%20Detection%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20Segmentation.pdf) | `chapter3B_segmentation.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch03/chapter3B_segmentation.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** [`results_ch3b.json`](code/ch03/results_ch3b.json) · [`ch3b_results.zip`](code/ch03/ch3b_results.zip) · `ch3b_ckpt.zip` |
-| 4A | อนุกรมเวลา: พยากรณ์อุณหภูมิด้วย RNN และ LSTM | แบ่งข้อมูลตามเวลา · `timeseries_dataset_from_array` · baseline สามัญสำนึก · Dense, Conv1D, SimpleRNN, LSTM, GRU · recurrent dropout, stacking, bidirectional · ข้อ 11 ปรับการเตรียมข้อมูล (ทายส่วนต่าง, sin/cos เวลา, ลมเป็นเวกเตอร์) | Jena Climate | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%204A%20%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2.pdf) | `chapter4A_timeseries_v3.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch04/chapter4A_timeseries_v3.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** [`ch4a_results.zip`](code/ch04/ch4a_results.zip) · `ch4a_ckpt.zip` |
-| 4B | Attention และ Transformer บนข้อมูล Jena ชุดเดิม | ข้อจำกัดของ RNN · scaled dot-product attention (คำนวณมือ 3 จุด) · multi-head attention · positional encoding แบบ sin/cos และแบบเรียนรู้เอง · Transformer encoder block · patching แบบ PatchTST · attention map | Jena Climate | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%204B%20Attention%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20Transformer.pdf) | `chapter4B_attention_transformer.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch04/chapter4B_attention_transformer.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** [`ch4b_results.zip`](code/ch04/ch4b_results.zip) · `ch4b_ckpt.zip` |
-| 5A | Autoencoder | Encoder–bottleneck–decoder · เทียบกับ PCA · denoising autoencoder · latent space 2 มิติ · จับความผิดปกติจาก reconstruction error และเลือก threshold จากชุด val | Fashion-MNIST, ECG5000, Jena Climate (ข้อเสริม) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%205A%20Autoencoder.pdf) | `chapter5A_autoencoder.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch05/chapter5A_autoencoder.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** [`ch5a_results.zip`](code/ch05/ch5a_results.zip) · `ch5a_ckpt.zip` |
-| 5B | VAE, GAN และ diffusion | VAE (reparameterization, KL, β) · interpolation ใน latent · DCGAN และ mode collapse · diffusion แบบย่อ (forward / reverse) · วัดคุณภาพภาพที่สร้างด้วย classifier | Fashion-MNIST | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%205B%20VAE%2C%20GAN%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20Diffusion.pdf) | `chapter5B_generative.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch05/chapter5B_generative.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** [`ch5b_results.zip`](code/ch05/ch5b_results.zip) · `ch5b_ckpt.zip` · ใช้ `ch5a_ckpt.zip` ได้ (ไม่บังคับ) |
-| 6 | Reinforcement learning: Q-learning และ DQN | Agent, environment, reward, return · Q-learning แบบตาราง · ε-greedy · DQN, replay buffer, target network · เทียบกับนโยบายสุ่ม ± SD | FrozenLake 4×4 (ลื่น), CartPole-v1 (Gymnasium) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%206%20Reinforcement%20learning%20%28Q-learning%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20DQN%29.pdf) | `chapter6_rl.ipynb`<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch06/chapter6_rl.ipynb)<br>**ไฟล์ที่เกี่ยวข้อง:** [`ch6_results.zip`](code/ch06/ch6_results.zip) · `ch6_ckpt.zip` |
+| บท | หัวข้อ | ชุดข้อมูล | Lecture | Lab |
+|:--|:--|:--|:--|:--|
+| 1 | Deep Learning: พื้นฐานโครงข่ายประสาทเทียม | บ้าน 12 หลัง, บ้าน 600 หลัง (ข้อมูลสมมติ) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%201%20Deep%20Learning%20%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%20v5.pdf) | house_outlier<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house_outlier.ipynb)<br>house600_forecast<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house600_forecast.ipynb) |
+| 2 | Image Classification: ConvNet | MNIST, Dogs vs Cats (1,000 / 500 / 1,000 ภาพ) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%202%20Image%20Classification%20with%20ConvNet.pdf) | part1_mnist_convnet<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch02/chapter2_part1_mnist_convnet.ipynb)<br>part2_dogs_vs_cats<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch02/chapter2_part2_dogs_vs_cats.ipynb) |
+| 3A | ConvNet ขั้นสูง: สถาปัตยกรรมสมัยใหม่และการอ่านใจโมเดล | Dogs vs Cats | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%203A%20ConvNet%20%E0%B8%82%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%AA%E0%B8%B9%E0%B8%87.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch03/chapter3A_modern_convnets_v2.ipynb) |
+| 3B | ไปไกลกว่าการจำแนก: Detection และ Segmentation | Oxford-IIIT Pet | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%203B%20Detection%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20Segmentation.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch03/chapter3B_segmentation.ipynb) |
+| 4A | อนุกรมเวลา: พยากรณ์อุณหภูมิด้วย RNN และ LSTM | Jena Climate | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%204A%20%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch04/chapter4A_timeseries_v3.ipynb) |
+| 4B | Attention และ Transformer บนข้อมูล Jena ชุดเดิม | Jena Climate | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%204B%20Attention%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20Transformer.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch04/chapter4B_attention_transformer.ipynb) |
+| 5A | Autoencoder | Fashion-MNIST, ECG5000, Jena Climate (ข้อเสริม) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%205A%20Autoencoder.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch05/chapter5A_autoencoder.ipynb) |
+| 5B | VAE, GAN และ diffusion | Fashion-MNIST | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%205B%20VAE%2C%20GAN%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20Diffusion.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch05/chapter5B_generative.ipynb) |
+| 6 | Reinforcement learning: Q-learning และ DQN | FrozenLake 4×4 (ลื่น), CartPole-v1 (Gymnasium) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%206%20Reinforcement%20learning%20%28Q-learning%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20DQN%29.pdf) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch06/chapter6_rl.ipynb) |
 
 ปุ่ม Open In Colab เปิด notebook จาก GitHub บน Colab โดยตรง (ตั้ง Runtime เป็น GPU) ทุก notebook มีปุ่มนี้และลิงก์กลับมา README ที่เซลล์บนสุด · ไฟล์ข้อมูลและ checkpoint (`.csv`, `*_ckpt.zip`, `fine_tuning.keras`) ต้องอัปโหลดขึ้น Colab เองก่อนรัน เพราะ `.keras` และ `*_ckpt.zip` ไม่ได้อยู่ใน repository
 
 ภาพสรุป: [Deep Learning Algorithm Cheat Sheet](Slide/images/Deep%20Learning%20Algorithm%20Cheat%20Sheet.jpeg) · [Deep Learning Notes](Slide/images/Deep%20Learning%20Notes.jpeg) · [Q-Learning สำหรับเด็ก](Slide/images/Q-Learning%20%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81.jpeg)
 
 ไฟล์ต้นฉบับ PowerPoint (`.pptx`) ไม่ได้อัปโหลดขึ้น repository (อยู่ใน `.gitignore`) ให้ใช้ไฟล์ PDF แทน
+
+### รายละเอียดแต่ละบท
+
+#### บท 1 · Deep Learning: พื้นฐานโครงข่ายประสาทเทียม
+
+**เนื้อหาหลัก**
+
+- Linear Regression และ MSE
+- ผลของ outlier
+- Multiple Linear Regression (MLR)
+- การปรับสเกล (Z-score) กับ Gradient Descent
+- นิวรอน ชั้นซ่อน และ ReLU
+- learning rate, batch, optimizer
+- แบ่ง Train / Val / Test
+- Regularization (L1/L2, dropout, early stopping)
+
+**Lab**
+
+- `chapter1_house_outlier.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house_outlier.ipynb)
+- `chapter1_house600_forecast.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house600_forecast.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- [`house12.csv`](code/ch01/house12.csv)
+- [`house600.csv`](code/ch01/house600.csv)
+
+#### บท 2 · Image Classification: ConvNet
+
+**เนื้อหาหลัก**
+
+- Convolution, padding, stride, pooling
+- ConvNet เทียบ Dense
+- data augmentation, dropout
+- feature extraction และ fine-tuning ด้วย VGG16
+
+**Lab**
+
+- `chapter2_part1_mnist_convnet.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch02/chapter2_part1_mnist_convnet.ipynb)
+- `chapter2_part2_dogs_vs_cats.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch02/chapter2_part2_dogs_vs_cats.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- `kaggle.json` (API token สำหรับดาวน์โหลด Dogs vs Cats)
+- `fine_tuning.keras` (ใช้ต่อในบทที่ 3A)
+
+#### บท 3A · ConvNet ขั้นสูง: สถาปัตยกรรมสมัยใหม่และการอ่านใจโมเดล
+
+**เนื้อหาหลัก**
+
+- Residual connection, BatchNormalization, SeparableConv2D
+- mini-Xception
+- activation ชั้นกลาง, filter visualization
+- Grad-CAM
+- รายงานผล 3 Seed (ค่าเฉลี่ย ± SD)
+
+**Lab**
+
+- `chapter3A_modern_convnets_v2.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch03/chapter3A_modern_convnets_v2.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- [`results_ch3a.json`](code/ch03/results_ch3a.json)
+- [`wrong_predictions.json`](code/ch03/wrong_predictions.json)
+- [`ch3a_outputs.zip`](code/ch03/ch3a_outputs.zip)
+- ต้องใช้ `fine_tuning.keras` จากบทที่ 2
+
+#### บท 3B · ไปไกลกว่าการจำแนก: Detection และ Segmentation
+
+**เนื้อหาหลัก**
+
+- Classification / Detection / Segmentation
+- IoU ของกล่อง, anchor, NMS, แนวคิด YOLO
+- U-Net แบบย่อ และผลของ skip connection
+- mean IoU และกับดักของ pixel accuracy
+
+**Lab**
+
+- `chapter3B_segmentation.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch03/chapter3B_segmentation.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- [`results_ch3b.json`](code/ch03/results_ch3b.json)
+- [`ch3b_results.zip`](code/ch03/ch3b_results.zip)
+- `ch3b_ckpt.zip`
+
+#### บท 4A · อนุกรมเวลา: พยากรณ์อุณหภูมิด้วย RNN และ LSTM
+
+**เนื้อหาหลัก**
+
+- แบ่งข้อมูลตามเวลา
+- `timeseries_dataset_from_array`
+- baseline สามัญสำนึก
+- Dense, Conv1D, SimpleRNN, LSTM, GRU
+- recurrent dropout, stacking, bidirectional
+- ข้อ 11 ปรับการเตรียมข้อมูล (ทายส่วนต่าง, sin/cos เวลา, ลมเป็นเวกเตอร์)
+
+**Lab**
+
+- `chapter4A_timeseries_v3.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch04/chapter4A_timeseries_v3.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- [`ch4a_results.zip`](code/ch04/ch4a_results.zip)
+- `ch4a_ckpt.zip`
+
+#### บท 4B · Attention และ Transformer บนข้อมูล Jena ชุดเดิม
+
+**เนื้อหาหลัก**
+
+- ข้อจำกัดของ RNN
+- scaled dot-product attention (คำนวณมือ 3 จุด)
+- multi-head attention
+- positional encoding แบบ sin/cos และแบบเรียนรู้เอง
+- Transformer encoder block
+- patching แบบ PatchTST
+- attention map
+
+**Lab**
+
+- `chapter4B_attention_transformer.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch04/chapter4B_attention_transformer.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- [`ch4b_results.zip`](code/ch04/ch4b_results.zip)
+- `ch4b_ckpt.zip`
+
+#### บท 5A · Autoencoder
+
+**เนื้อหาหลัก**
+
+- Encoder–bottleneck–decoder
+- เทียบกับ PCA
+- denoising autoencoder
+- latent space 2 มิติ
+- จับความผิดปกติจาก reconstruction error และเลือก threshold จากชุด val
+
+**Lab**
+
+- `chapter5A_autoencoder.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch05/chapter5A_autoencoder.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- [`ch5a_results.zip`](code/ch05/ch5a_results.zip)
+- `ch5a_ckpt.zip`
+
+#### บท 5B · VAE, GAN และ diffusion
+
+**เนื้อหาหลัก**
+
+- VAE (reparameterization, KL, β)
+- interpolation ใน latent
+- DCGAN และ mode collapse
+- diffusion แบบย่อ (forward / reverse)
+- วัดคุณภาพภาพที่สร้างด้วย classifier
+
+**Lab**
+
+- `chapter5B_generative.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch05/chapter5B_generative.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- [`ch5b_results.zip`](code/ch05/ch5b_results.zip)
+- `ch5b_ckpt.zip`
+- ใช้ `ch5a_ckpt.zip` ได้ (ไม่บังคับ)
+
+#### บท 6 · Reinforcement learning: Q-learning และ DQN
+
+**เนื้อหาหลัก**
+
+- Agent, environment, reward, return
+- Q-learning แบบตาราง
+- ε-greedy
+- DQN, replay buffer, target network
+- เทียบกับนโยบายสุ่ม ± SD
+
+**Lab**
+
+- `chapter6_rl.ipynb` · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch06/chapter6_rl.ipynb)
+
+**ไฟล์ที่เกี่ยวข้อง**
+
+- [`ch6_results.zip`](code/ch06/ch6_results.zip)
+- `ch6_ckpt.zip`
 
 ## Notebook และชุดข้อมูลบทที่ 1
 
