@@ -7,6 +7,8 @@
 
 ## สรุปเนื้อหาแต่ละบท
 
+เอกสารสรุป: [Deep Learning Notes (PDF, 6 แผ่น)](notes/Deep_Learning_Notes.pdf)
+
 | บท | เนื้อหา | Lecture | Lab |
 |:--|:--|:--|:--|
 | 1 | **Deep Learning: พื้นฐานโครงข่ายประสาทเทียม**<br>• Linear Regression และ MSE<br>• ผลของ Outlier<br>• Multiple Linear Regression (MLR)<br>• การปรับสเกล (Z-Score) กับ Gradient Descent<br>• นิวรอน ชั้นซ่อน และ ReLU<br>• Learning Rate, Batch, Optimizer<br>• แบ่ง Train / Val / Test<br>• Regularization (L1/L2, Dropout, Early Stopping)<br><br>ชุดข้อมูล: บ้าน 12 หลัง, บ้าน 600 หลัง (ข้อมูลสมมติ) | [PDF](Slide/pdf/%E0%B8%9A%E0%B8%97%E0%B8%97%E0%B8%B5%E0%B9%88%201%20Deep%20Learning%20%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B2%E0%B8%97%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%20v5.pdf) | house_outlier<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house_outlier.ipynb)<br>house600_forecast<br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house600_forecast.ipynb)<br><br>ไฟล์ที่เกี่ยวข้อง<br>[`house12.csv`](code/ch01/house12.csv)<br>[`house600.csv`](code/ch01/house600.csv) |
