@@ -94,6 +94,7 @@
 ```
 .
 ├── README.md
+├── notes/        แผ่นสรุป Deep Learning Notes (DL-01 ถึง DL-06 .jpeg) และ Deep_Learning_Notes.pdf
 ├── Slide/
 │   ├── pdf/      สไลด์ประกอบการสอน (PDF) บทที่ 1–6
 │   ├── images/   ภาพสรุป (Cheat Sheet, Notes, Q-Learning)
