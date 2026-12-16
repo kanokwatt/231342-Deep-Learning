@@ -72,6 +72,26 @@
 - Transformer ในบทที่ 4B ใช้ค่าตั้งต้นชุดเดียวที่ไม่ได้จูน ผลนี้ไม่ได้แสดงว่า Transformer แพ้ LSTM เสมอ
 - ผลอาจต่างเล็กน้อยเมื่อรันซ้ำ เพราะการคำนวณบน GPU ไม่ deterministic
 
+## เปิด notebook ใน Google Colab
+
+กดปุ่มเพื่อเปิด notebook จาก GitHub บน Colab โดยตรง (ตั้ง Runtime เป็น GPU) ทุก notebook มีปุ่มนี้และลิงก์กลับมา README ที่เซลล์บนสุด
+
+| Notebook | เปิดใน Colab |
+|:--|:--|
+| `chapter1_house600_forecast.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house600_forecast.ipynb) |
+| `chapter1_house_outlier.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch01/chapter1_house_outlier.ipynb) |
+| `chapter2_part1_mnist_convnet.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch02/chapter2_part1_mnist_convnet.ipynb) |
+| `chapter2_part2_dogs_vs_cats.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch02/chapter2_part2_dogs_vs_cats.ipynb) |
+| `chapter3A_modern_convnets_v2.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch03/chapter3A_modern_convnets_v2.ipynb) |
+| `chapter3B_segmentation.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch03/chapter3B_segmentation.ipynb) |
+| `chapter4A_timeseries_v3.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch04/chapter4A_timeseries_v3.ipynb) |
+| `chapter4B_attention_transformer.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch04/chapter4B_attention_transformer.ipynb) |
+| `chapter5A_autoencoder.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch05/chapter5A_autoencoder.ipynb) |
+| `chapter5B_generative.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch05/chapter5B_generative.ipynb) |
+| `chapter6_rl.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokwatt/231342-Deep-Learning/blob/main/code/ch06/chapter6_rl.ipynb) |
+
+Colab เปิดได้เฉพาะ notebook ส่วนไฟล์ข้อมูลและ checkpoint (`.csv`, `*_ckpt.zip`, `fine_tuning.keras`) ต้องอัปโหลดขึ้น Colab เองก่อนรัน (ไฟล์ `.keras` และ `*_ckpt.zip` ไม่ได้อยู่ใน repository)
+
 ## วิธีใช้ notebook
 
 1. เปิด notebook ใน Google Colab และตั้ง Runtime เป็น GPU
